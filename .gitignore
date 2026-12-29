@@ -1,0 +1,14 @@
+# Local secrets / environment
+.env
+config/database.local.php
+/config/razorpay.php
+
+
+# Logs and temporary files
+*.log
+.DS_Store
+Thumbs.db
+
+# Editor / OS
+.vscode/
+.idea/
